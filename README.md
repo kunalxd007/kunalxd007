@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | Software Engineer | Tech Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+%26+Mobile+Developer;Automation+%26+Bot+Developer;Passionate+About+Scalable+Software;Always+Learning+New+Technologies" alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+%26+App+Developer;Automation+%26+Bot+Developer;Passionate+About+Scalable+Software;Always+Learning+New+Technologies" alt="Typing Animation"/>
 </p>
 
 ---
